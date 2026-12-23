@@ -1,0 +1,17 @@
+# Python / 构建产物
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+*.exe
+*.zip
+
+# 个人使用数据
+记录_*.csv
+每日汇总.csv
+每日总结.log
+每月总结.log
+theme.json
+备份/
+下载/
